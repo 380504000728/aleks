@@ -1,0 +1,31 @@
+form: flex-pages
+id: 'tmp://forms/session/9624f58733f1fd79732fcff7fe10efec'
+unique_id: 9624f58733f1fd79732fcff7fe10efec
+url: '/pages/blog/news-25/:add'
+user:
+  username: gravity
+  email: aleks@acp.com.ua
+timestamps:
+  created: 1759842239
+  updated: 1759842239
+data: null
+files: {  }
+object:
+  type: pages
+  key: blog/news-25
+  storage_key: ''
+  timestamp: 0
+  serialized:
+    __META: {  }
+    storage_key: ''
+    parent_key: 03.blog
+    order: false
+    folder: news-25
+    template: blog
+    lang: ''
+    root: false
+    route: /blog
+    name: blog
+    header:
+      title: 'News 25'
+    frontmatter: "title: 'News 25'\n"

@@ -1,0 +1,71 @@
+<?php
+return [
+    '@class' => 'Grav\\Common\\File\\CompiledYamlFile',
+    'filename' => '/var/www/back.acp.com.ua/user/plugins/popular-articles/blueprints.yaml',
+    'modified' => 1759847909,
+    'size' => 1238,
+    'data' => [
+        'name' => 'Popular Articles',
+        'slug' => 'popular-articles',
+        'type' => 'plugin',
+        'version' => '1.0.2',
+        'description' => 'Display a list of the most popular articles from a blog',
+        'icon' => 'star',
+        'author' => [
+            'name' => 'Tanguy Dechiron',
+            'email' => 'tanguy.dechiron@gmail.com'
+        ],
+        'homepage' => 'https://github.com/techws-dev/grav-plugin-popular-articles',
+        'keywords' => 'grav, plugin, popular, articles, list',
+        'bugs' => 'https://github.com/techws-dev/grav-plugin-popular-articles/issues',
+        'docs' => 'https://github.com/techws-dev/grav-plugin-popular-articles/blob/main/README.md',
+        'license' => 'MIT',
+        'dependencies' => [
+            0 => [
+                'name' => 'grav',
+                'version' => '>=1.7.0'
+            ],
+            1 => [
+                'name' => 'admin',
+                'version' => '>=1.10.0'
+            ]
+        ],
+        'form' => [
+            'validation' => 'loose',
+            'fields' => [
+                'enabled' => [
+                    'type' => 'toggle',
+                    'label' => 'PLUGIN_ADMIN.PLUGIN_STATUS',
+                    'highlight' => 1,
+                    'default' => 0,
+                    'options' => [
+                        1 => 'PLUGIN_ADMIN.ENABLED',
+                        0 => 'PLUGIN_ADMIN.DISABLED'
+                    ],
+                    'validate' => [
+                        'type' => 'bool'
+                    ]
+                ],
+                'blog_route' => [
+                    'type' => 'text',
+                    'label' => 'PLUGIN_POPULAR_ARTICLES.BLOG_ROUTE_LABEL',
+                    'default' => '/blog',
+                    'placeholder' => '/blog',
+                    'validate' => [
+                        'pattern' => '/([a-z\\-_]+/?)+'
+                    ]
+                ],
+                'articles_count' => [
+                    'type' => 'range',
+                    'label' => 'PLUGIN_POPULAR_ARTICLES.ARTICLES_COUNT_LABEL',
+                    'default' => 5,
+                    'validate' => [
+                        'type' => 'number',
+                        'min' => 1,
+                        'max' => 10
+                    ]
+                ]
+            ]
+        ]
+    ]
+];

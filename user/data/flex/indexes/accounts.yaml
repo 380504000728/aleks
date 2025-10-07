@@ -1,0 +1,9 @@
+version: '1.2'
+timestamp: 1759842013
+count: 1
+index:
+  gravity:
+    storage_key: gravity
+    storage_timestamp: 1759842013
+    key: gravity
+    email: aleks@acp.com.ua
